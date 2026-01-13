@@ -1,0 +1,10 @@
+{
+  "app.dotz.com.br": {
+    "theme": "dotz",
+    "features": ["onboarding", "simulation"]
+  },
+  "localhost": {
+    "theme": "noverde",
+    "features": ["onboarding", "simulacao"]
+  }
+}
