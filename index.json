@@ -6,5 +6,9 @@
   "localhost": {
     "theme": "noverde",
     "features": ["onboarding", "simulation"]
+  },
+  "santander.noverde.com.br": {
+    "theme": "sim",
+    "features": ["onboarding", "simulation"]
   }
 }
