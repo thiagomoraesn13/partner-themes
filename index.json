@@ -5,6 +5,6 @@
   },
   "localhost": {
     "theme": "noverde",
-    "features": ["onboarding", "simulacao"]
+    "features": ["onboarding", "simulation"]
   }
 }
